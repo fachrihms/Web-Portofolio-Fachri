@@ -1,3 +1,18 @@
+// Tema: dark (default) atau light, disimpan di browser
+const root = document.documentElement, themeBtn = document.getElementById("theme");
+function setTheme(t) {
+  root.dataset.theme = t;
+  themeBtn.textContent = t === "dark" ? "Mode terang" : "Mode gelap";
+}
+let savedTheme = null;
+try { savedTheme = localStorage.getItem("theme"); } catch (e) {}
+setTheme(savedTheme === "light" ? "light" : "dark");
+themeBtn.addEventListener("click", () => {
+  const next = root.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+
 // Edit daftar project di sini. type: "web" atau "data"
 const projects = [
   {
