@@ -5,7 +5,7 @@ const projects = [
     title: "Sharing-an | Bayar Sesuai Pesanan",
     img: "assets/sharingan.webp",
     alt: "Tampilan aplikasi split bill",
-    desc: "Split bill per item. Foto struk, tiap orang centang menu miliknya, dan tagihan langsung terhitung beserta pajak, service, dan diskon.",
+    desc: "Split bill per item. Foto struk, tiap orang centang menu miliknya, dan tagihan langsung terhitung beserta pajak, service, dan diskon. (Disarankan buka di HP)",
     tags: ["Next.js", "OpenNext", "Cloudflare", "Gemini API", "OpenRouter"],
     links: [["Live demo", "https://sharing-an.ri-build.workers.dev/"]]
   },
