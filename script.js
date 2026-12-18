@@ -3,7 +3,7 @@ const projects = [
   {
     type: "web",
     title: "Bayar Sesuai Pesanan",
-    img: "img/sharingan.webp",
+    img: "assets/sharingan.webp",
     alt: "Tampilan aplikasi split bill",
     desc: "Split bill per item. Foto struk, tiap orang centang menu miliknya, dan tagihan langsung terhitung beserta pajak, service, dan diskon.",
     tags: ["Next.js", "OpenNext", "Cloudflare", "Gemini API", "OpenRouter"],
@@ -12,7 +12,7 @@ const projects = [
   {
     type: "web",
     title: "Stocklysis",
-    img: "img/stocklysis.webp",
+    img: "assets/stocklysis.webp",
     alt: "Tampilan aplikasi tren harga saham",
     desc: "Upload data historis saham (CSV atau Excel), lihat grafik harga penutupan per bulan, dan bandingkan 8 model ML untuk eksperimen prediksi harga.",
     tags: ["HTML", "CSS", "JavaScript", "Puter.js"],
@@ -21,7 +21,7 @@ const projects = [
   {
     type: "web",
     title: "Finance Tracker by Email",
-    img: "img/finance.webp",
+    img: "assets/finance.webp",
     alt: "Dashboard pengeluaran",
     desc: "Mencatat pengeluaran otomatis dari email notifikasi bank dan e-wallet, menyimpannya ke Google Sheets, lalu menampilkannya di dashboard web dengan login.",
     tags: ["Google Apps Script", "Gmail", "Google Sheets", "JavaScript"],
@@ -30,7 +30,7 @@ const projects = [
   {
     type: "web",
     title: "Pasento",
-    img: "img/pasento.webp",
+    img: "assets/pasento.webp",
     alt: "Kalkulator persentase",
     desc: "Kalkulator persentase: X% dari Y, X adalah berapa persen, dan naik atau turun berapa persen. Ada riwayat hitungan dan tombol salin hasil.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -39,7 +39,7 @@ const projects = [
   {
     type: "web",
     title: "Tekan Gambar",
-    img: "img/compressor.webp",
+    img: "assets/compressor.webp",
     alt: "Kompresor PNG dan JPG",
     desc: "Kompres PNG dan JPG langsung di browser tanpa upload ke server. Bisa banyak file sekaligus, dengan pengaturan kualitas dan lebar maksimal.",
     tags: ["HTML", "CSS", "JavaScript"],
@@ -48,7 +48,7 @@ const projects = [
   {
     type: "data",
     title: "Pharmacy Sales Dashboard",
-    img: "img/pharmacy.webp",
+    img: "assets/pharmacy.webp",
     alt: "Dashboard Tableau penjualan farmasi",
     desc: "Dashboard performa sales farmasi: total pendapatan, achievement rate, dan customer yang paling menguntungkan.",
     tags: ["Tableau"],
