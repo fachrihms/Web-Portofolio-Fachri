@@ -73,9 +73,10 @@ pre.thumb { margin: 0; padding: 1rem; overflow: auto; background: #011936; color
 .acts { display: flex; gap: 1rem; margin-top: auto; padding-top: .5rem; font-weight: 600; }
 
 .xp { display: grid; gap: 2.25rem; }
-.org { position: relative; border-left: 2px solid var(--edge); padding-left: 1.5rem; }
-.org::before { content: ""; position: absolute; left: -.6rem; top: .2rem; width: 1rem; height: 1rem; border-radius: 50%;
-  background: var(--cyan); border: 2px solid var(--edge); }
+.org { position: relative; border-left: 2px solid var(--edge); padding-left: 2.25rem; }
+.org-head { display: flex; align-items: center; gap: .875rem; margin-left: calc(-2.25rem - 2px - 1.5rem); position: relative; }
+.logo { flex: none; width: 3rem; height: 3rem; border-radius: .75rem; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+.logo.mono { display: grid; place-items: center; background: var(--surface); color: var(--link); font: 700 1rem var(--display); border-color: var(--edge); }
 .org h3 { font-size: 1.1rem; font-weight: 600; }
 .meta { margin: .25rem 0 0; color: var(--ink2); font-size: .95rem; }
 .roles { list-style: none; margin: 1rem 0 0; padding: 0 0 0 .25rem; display: grid; gap: 1rem; border-left: 2px solid var(--line); }
