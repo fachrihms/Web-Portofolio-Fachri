@@ -10,7 +10,7 @@
 :root[data-theme="light"] {
   --bg: #F4FFFD; --surface: #E3FBF9; --tint: #CDFBF8; --line: #B9E6E2;
   --ink: #011936; --ink2: #3A4A62; --edge: #011936; --link: #011936;
-  --btn-bg: #011936; --btn-fg: #6EF9F5; --band: #011936; --thumb-bg: #fff;
+  --btn-bg: #011936; --btn-fg: #6EF9F5; --band: #E3FBF9; --thumb-bg: #fff;
   --glow: 0 .5rem 1.75rem rgba(1, 25, 54, .14);
   color-scheme: light;
 }
