@@ -88,6 +88,10 @@ pre.thumb { margin: 0; padding: 1rem; overflow: auto; background: #011936; color
 .band { background: var(--band); color: #F4FFFD; border-block: 1px solid var(--line); }
 .band .wrap { padding-block: 3rem; }
 .band .tags li { background: transparent; color: #6EF9F5; border-color: #6EF9F5; font-size: 1rem; padding: .3rem .9rem; }
+.stack { list-style: none; display: flex; flex-wrap: wrap; gap: .75rem; padding: 0; margin: 0; }
+.stack li { display: flex; align-items: center; gap: .6rem; padding: .45rem 1rem .45rem .8rem; border: 1px solid #6EF9F5;
+  border-radius: .6rem; color: #F4FFFD; font-weight: 600; }
+.stack svg { width: 1.3rem; height: 1.3rem; fill: #6EF9F5; flex: none; }
 footer p { max-width: 32rem; margin: 0 0 1rem; color: var(--ink2); }
 footer .links { display: flex; gap: 1.5rem; flex-wrap: wrap; font-weight: 600; }
 
